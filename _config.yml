@@ -1,0 +1,6 @@
+title: "Java Interview Questions and Answers: 2027 Edition With Code"
+description: "Java interview questions and answers with tested code: OOP, strings, equals/hashCode, collections and HashMap internals, generics, streams, records, sealed classes, pattern matching, concurrency, virtual threads, JVM, garbage collection and Spring Boot."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

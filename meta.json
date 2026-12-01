@@ -1,0 +1,26 @@
+{
+  "description": "Java interview questions and answers with tested code: OOP, strings, equals/hashCode, collections and HashMap internals, generics, streams, records, sealed classes, pattern matching, concurrency, virtual threads, JVM, garbage collection and Spring Boot.",
+  "topics": [
+    "java",
+    "java-interview-questions",
+    "interview-questions",
+    "core-java",
+    "java-21",
+    "java-25",
+    "collections",
+    "concurrency",
+    "virtual-threads",
+    "jvm",
+    "spring-boot",
+    "coding-interview",
+    "interview-preparation",
+    "backend",
+    "interview",
+    "interview-practice",
+    "algorithm",
+    "leetcode",
+    "javascript",
+    "python"
+  ],
+  "pages": true
+}
